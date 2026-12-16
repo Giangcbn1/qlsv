@@ -18,7 +18,15 @@ Cần cài [Git](https://git-scm.com/download/win). Repo là Private nên lần 
 git clone https://github.com/Giangcbn1/qlsv.git
 ```
 
-Không cần Git: mở repo trên web, bấm vào `QLSV_mang_sang_may_moi.zip` → nút **Download** (tải thẳng file zip).
+**Không cần cài Git** - dùng `curl` có sẵn trên Windows 10/11 (chỉ chạy được khi repo để **Public**), mở PowerShell và chạy:
+
+```
+curl.exe -L -o QLSV_mang_sang_may_moi.zip https://github.com/Giangcbn1/qlsv/raw/main/QLSV_mang_sang_may_moi.zip
+```
+
+Cách này tải file zip về ngay thư mục đang đứng (không có thư mục `qlsv`), nên ở các bước dưới bỏ phần `qlsv\` trong đường dẫn.
+
+Hoặc dùng trình duyệt: mở repo trên web, bấm vào `QLSV_mang_sang_may_moi.zip` → nút **Download** (tải thẳng file zip).
 Đừng dùng **Code → Download ZIP**: cách đó chỉ tải được file trỏ LFS vài trăm byte, không phải zip thật.
 
 ## Chạy trên máy mới
